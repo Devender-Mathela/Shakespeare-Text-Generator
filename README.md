@@ -57,10 +57,10 @@ Shakespeare-Text-Generator/
 │   └── input.txt
 │
 ├── models/
-│   └── transformer_model.py
+│   └── text_generator.py
 │
 ├── outputs/
-│   └── generated_text.txt
+│   └── more.txt
 │
 ├── README.md
 └── assets/
@@ -89,7 +89,7 @@ The model will begin training on Shakespeare text data.
 
 Run the generation script:
 
-python generate.py
+python models/text_generator.py
 
 Example generated output:
 
